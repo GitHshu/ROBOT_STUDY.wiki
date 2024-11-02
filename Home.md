@@ -5,4 +5,5 @@ In this wiki,I want to share my experience in studying robot.
 I like reading,in particular,the old books.Maybe the share is no great use for you,you can leave with peace in this condition.
 我学习的内容也许会有些老，但是这个时候，如果不感兴趣，您可以选择离开。
 
+AND SOME COMPLAINTS MAYBE.
 By the way,my English is not very good.
